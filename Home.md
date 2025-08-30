@@ -1,1 +1,1 @@
-Creating your own blockset:
+[Creating your own blockset](https://github.com/samiscool51/hueblocks-gtnh/wiki/Creating-your-own-Blockset)
